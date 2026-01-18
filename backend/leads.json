@@ -1,0 +1,13 @@
+[
+  {
+    "id": "00B04E99",
+    "nome": "teste2",
+    "whatsapp": "(47) 98478-0036",
+    "consumo_original": "R$ 600,00",
+    "consumo_valor": 600.0,
+    "arquivo_conta": "00B04E99_20260118172528.pdf",
+    "arquivo_original_name": "INSTRUÇÕES INICIAIS -.pdf",
+    "created_at": "2026-01-18T17:25:28.091812",
+    "status": "novo"
+  }
+]
